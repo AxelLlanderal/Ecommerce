@@ -1,0 +1,36 @@
+body {
+    background-color: #f4f6f9;
+}
+
+.logo {
+    width: 90px;
+    height: 70px;
+    object-fit: contain;
+    background-color: white;
+    border-radius: 8px;
+    padding: 5px;
+}
+
+.card {
+    border-radius: 15px;
+    overflow: hidden;
+    transition: transform 0.3s ease;
+}
+
+.card:hover {
+    transform: scale(1.03);
+}
+
+.producto-img {
+    height: 180px;
+    object-fit: contain;
+    padding: 10px;
+    background-color: #fff;
+}   
+
+.precio {
+    font-size: 20px;
+    font-weight: bold;
+    color: #198754;
+    margin-bottom: 10px;
+}
